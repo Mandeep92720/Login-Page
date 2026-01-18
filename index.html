@@ -1,0 +1,82 @@
+<html lang="en">
+
+
+@keyframes slideIn {
+from {
+transform: translateY(50px);
+opacity: 0;
+}
+to {
+transform: translateY(0);
+opacity: 1;
+}
+}
+
+
+.login-box h2 {
+text-align: center;
+margin-bottom: 20px;
+}
+
+
+.input-group {
+margin-bottom: 15px;
+}
+
+
+.input-group input {
+width: 100%;
+padding: 10px;
+border-radius: 6px;
+border: 1px solid #ccc;
+outline: none;
+transition: border 0.3s;
+}
+
+
+.input-group input:focus {
+border-color: #2575fc;
+}
+
+
+button {
+width: 100%;
+padding: 10px;
+border: none;
+border-radius: 6px;
+background: #2575fc;
+color: white;
+font-size: 16px;
+cursor: pointer;
+transition: background 0.3s, transform 0.2s;
+}
+
+
+button:hover {
+background: #1a5fd0;
+transform: scale(1.05);
+}
+
+
+.footer-text {
+text-align: center;
+margin-top: 15px;
+font-size: 14px;
+color: #555;
+}
+</style>
+</head>
+<body>
+<div class="login-box">
+<h2>Login</h2>
+<div class="input-group">
+<input type="text" placeholder="Username" />
+</div>
+<div class="input-group">
+<input type="password" placeholder="Password" />
+</div>
+<button>Sign In</button>
+<div class="footer-text">Animated Login UI</div>
+</div>
+</body>
+</html>
